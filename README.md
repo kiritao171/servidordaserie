@@ -1,0 +1,2 @@
+# servidordaserie
+servidor de mine
